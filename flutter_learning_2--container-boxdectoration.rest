@@ -1,0 +1,15 @@
+child:Container(
+            child: new Text('rabbit',style: TextStyle(fontSize: 33.0),),
+            alignment: Alignment.topCenter,
+            width: 300.0,
+            height: 333.0,
+//            color: Colors.deepOrange,
+            padding: const EdgeInsets.fromLTRB(20.0, 10.0, 0, 0),
+            margin: const EdgeInsets.all(20.0),
+            decoration: new BoxDecoration(
+              gradient: const LinearGradient(
+                  colors:[Colors.deepOrange,Colors.amber,Colors.deepPurple]),
+              border: Border.all(width: 3.0,color: Colors.green)
+
+            ) ,
+          ) ,
