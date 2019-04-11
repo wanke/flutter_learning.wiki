@@ -1,0 +1,11 @@
+home:Scaffold(
+        body: Center(
+          child:Container(
+            child: new Text('rabbit',style: TextStyle(fontSize: 33.0),),
+            alignment: Alignment.topCenter,
+            width: 300.0,
+            height: 333.0,
+            color: Colors.deepOrange,
+          ) ,
+        ),
+      )
