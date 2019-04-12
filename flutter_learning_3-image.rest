@@ -1,0 +1,9 @@
+child: Container(
+            child: new Image.network(
+              'http://www.adwzw.com/uploadfile/2018/0611/20180611063119982.jpg',
+              fit: BoxFit.fill,
+              // ignore: argument_type_not_assignable
+            ),
+            width: 300.0,
+            height: 400.0,
+            color: Color.fromARGB(224, 233, 23, 44),
